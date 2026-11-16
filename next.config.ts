@@ -76,7 +76,7 @@ const nextConfig: NextConfig = {
             { source: "/chiots-disponibles/luna", destination: "/chiots-disponibles/noxy", permanent: true },
             {
                 source: "/chiots-disponibles/aki-blue",
-                destination: "/chiots-disponibles/cosmo",
+                destination: "/chiots-disponibles/sirius",
                 permanent: true
             },
             {
