@@ -39,7 +39,8 @@ import {
     generateStructuredDataGraph,
     generateWebPageSchema,
 } from "@/lib/schema-generators";
-import { getPuppyBreedLabel, litterCertifications, puppies, type Puppy } from "./puppies";
+import { getPuppyBreed, litterCertifications, puppies, puppySharedHighlights, type Puppy } from "./puppies";
+import { PuppyBreedBadge } from "./puppy-breed-badge";
 import { getPuppyParentProfiles } from "./puppy-parents";
 import {
     buildPuppyItemListStructuredData,
@@ -259,6 +260,7 @@ export default function NosChiotsPage() {
 
                                                 <div className="min-w-0 space-y-2 p-4 text-left md:space-y-3 md:p-6">
                                                     <div className="space-y-1">
+                                                        <PuppyBreedBadge puppy={puppy} />
                                                         <h2 className={`text-xl font-bold md:text-2xl ${puppy.sexe.toLowerCase().includes("femelle") ? "text-pink-600 dark:text-pink-400" : "text-male-600 dark:text-male-300"}`}>{puppy.name}</h2>
                                                         <p className="line-clamp-3 text-sm leading-relaxed text-muted-foreground md:line-clamp-none md:text-base">
                                                             {puppy.description}
@@ -266,7 +268,6 @@ export default function NosChiotsPage() {
                                                     </div>
 
                                                     <div className="flex flex-wrap gap-1.5 md:gap-2">
-                                                        <Badge variant="outline" className="border-primary text-primary font-semibold">{getPuppyBreedLabel(puppy)}</Badge>
                                                         <Badge variant="secondary">
                                                             <SexIcon className={`mr-1 h-4 w-4 ${puppy.sexe.toLowerCase().includes("femelle") ? "text-pink-600 dark:text-pink-400" : "text-male-600 dark:text-male-300"}`} aria-hidden="true" />
                                                             {puppy.sexe}
@@ -277,7 +278,7 @@ export default function NosChiotsPage() {
                                                         ) : null}
                                                         <Badge variant="secondary">{puppy.parents.replace("Parents : ", "")}</Badge>
                                                         <Badge variant="outline">{puppy.size}</Badge>
-                                                        {["Pédigrée FFP", "Test ADN Embark", "Parents purs Pomsky"].map((label) => (
+                                                        {getPuppyBreed(puppy) === "Pomsky" && puppySharedHighlights.map((label) => (
                                                             <Badge key={label} variant="outline">{label}</Badge>
                                                         ))}
                                                         {certification ? (
@@ -428,6 +429,20 @@ export default function NosChiotsPage() {
                                 <Link href="/contact" className="mt-5 inline-flex rounded-full bg-primary px-6 py-3 font-semibold text-primary-foreground transition-opacity hover:opacity-90">Se renseigner sur cette portée</Link>
                             </article>
                         ))}
+                        <article className="rounded-3xl border border-primary/20 bg-primary/5 p-6 md:p-8">
+                            <h3 className="text-xl font-bold md:text-2xl">Naissance de Spitz nains poméraniens à marquage Husky</h3>
+                            <figure className="mt-4 max-w-md">
+                                <Image
+                                    src="/pages/puppies/naissance-spitz-pomeranien-husky-20261123.webp"
+                                    alt="Des chiots Spitz nains poméraniens nouveau-nés tètent leur mère"
+                                    width={1050}
+                                    height={1400}
+                                    sizes="(max-width: 540px) 85vw, 448px"
+                                    className="h-auto w-full rounded-2xl"
+                                />
+                                <figcaption className="mt-3 font-medium">6 chiots nés, bientôt présentés.</figcaption>
+                            </figure>
+                        </article>
                     </section>
 
                     <section className="relative mx-auto mb-12 overflow-hidden rounded-4xl border border-primary/12 bg-[radial-gradient(circle_at_top_right,rgba(196,86,55,0.12),transparent_32%),linear-gradient(180deg,rgba(255,255,255,0.92),rgba(248,240,236,0.86))] p-6 text-center shadow-sm dark:border-white/10 dark:bg-[linear-gradient(135deg,rgba(39,19,16,0.98),rgba(64,30,25,0.94),rgba(28,13,11,0.98))] dark:shadow-[0_18px_60px_rgba(0,0,0,0.42)] md:p-10">

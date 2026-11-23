@@ -278,50 +278,54 @@ const puppiesUnsorted: Puppy[] = [
     "coat": "Spitz nain Poméranien à marquage Husky",
     "color": "Gris noir et blanc",
     "sexe": "Mâle",
-    "weight": "Poids adulte estimé : 2 kg",
+    "weight": "Poids adulte estimé : 2 à 3 kg",
     "parents": "Parents : BULLE & LEGENDE",
     "readyDate": "Disponible",
     "age": "Date de naissance à préciser",
     "size": "Spitz nain Poméranien",
     "ruler": "Marquage Husky",
-    "description": "Noxy est un mâle Spitz nain Poméranien à marquage Husky, issu de Bulle et Légende. Son pelage est gris, noir et blanc. Son poids adulte est estimé à environ 2 kg, une estimation qui pourra évoluer avec sa croissance. Il est disponible : contactez-nous pour connaître les modalités de son adoption.",
+    "description": "Noxy est un mâle Spitz nain Poméranien à marquage Husky, issu de Bulle et Légende. Son pelage est gris, noir et blanc. Son poids adulte est estimé entre 2 et 3 kg, une estimation qui pourra évoluer avec sa croissance. Il est disponible : contactez-nous pour connaître les modalités de son adoption.",
     "highlights": [
         "Mâle",
         "Poméranien à marquage Husky",
-        "Poids adulte estimé : 2 kg"
+        "Poids adulte estimé : 2 à 3 kg"
     ],
     "images": [
         {
-            "src": "pages/puppies/noxy-pomeranien-marquage-husky-3.webp",
-            "sourceSrc": "pages/puppies/noxy-pomeranien-marquage-husky-3.webp",
-            "thumbSrc": "pages/puppies/noxy-pomeranien-marquage-husky-3-sm.webp",
-            "alt": "Noxy, mâle Poméranien à marquage Husky gris, noir et blanc - photo 3",
-            "fit": "contain"
-        },
-        {
-            "src": "pages/puppies/noxy-pomeranien-marquage-husky-1.webp",
-            "sourceSrc": "pages/puppies/noxy-pomeranien-marquage-husky-1.webp",
-            "thumbSrc": "pages/puppies/noxy-pomeranien-marquage-husky-1-sm.webp",
+            "src": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-1.webp",
+            "sourceSrc": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-1.webp",
+            "thumbSrc": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-1-sm.webp",
             "alt": "Noxy, mâle Poméranien à marquage Husky gris, noir et blanc - photo 1",
             "fit": "contain"
         },
         {
-            "src": "pages/puppies/noxy-pomeranien-marquage-husky-2.webp",
-            "sourceSrc": "pages/puppies/noxy-pomeranien-marquage-husky-2.webp",
-            "thumbSrc": "pages/puppies/noxy-pomeranien-marquage-husky-2-sm.webp",
+            "src": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-2.webp",
+            "sourceSrc": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-2.webp",
+            "thumbSrc": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-2-sm.webp",
             "alt": "Noxy, mâle Poméranien à marquage Husky gris, noir et blanc - photo 2",
             "fit": "contain"
         },
         {
-            "src": "pages/puppies/noxy-pomeranien-marquage-husky-4.webp",
-            "sourceSrc": "pages/puppies/noxy-pomeranien-marquage-husky-4.webp",
-            "thumbSrc": "pages/puppies/noxy-pomeranien-marquage-husky-4-sm.webp",
+            "src": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-3.webp",
+            "sourceSrc": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-3.webp",
+            "thumbSrc": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-3-sm.webp",
+            "alt": "Noxy, mâle Poméranien à marquage Husky gris, noir et blanc - photo 3",
+            "fit": "contain"
+        },
+        {
+            "src": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-4.webp",
+            "sourceSrc": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-4.webp",
+            "thumbSrc": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-4-sm.webp",
             "alt": "Noxy, mâle Poméranien à marquage Husky gris, noir et blanc - photo 4",
             "fit": "contain"
         }
     ],
+    "video": {
+        "src": "/pages/puppies/noxy-pomeranien-20261123.mp4",
+        "poster": "/pages/puppies/noxy-pomeranien-marquage-husky-20261123-1.webp"
+    },
     "linkTo": "/contact",
-    "updatedAt": "2026-11-12"
+    "updatedAt": "2026-11-23"
 },
     {
         name: "SUNNY",
@@ -366,8 +370,8 @@ const puppiesUnsorted: Puppy[] = [
         name: "BILLY",
         price: 2500,
         priceCurrency: "EUR",
-        isReserved: false,
-        updatedAt: "2026-11-12",
+        isReserved: true,
+        updatedAt: "2026-11-23",
         coat: "Pomsky F4 (ADN Poméranian / Husky)",
         color: "Blanc polaire",
         sexe: "Mâle",
@@ -375,7 +379,7 @@ const puppiesUnsorted: Puppy[] = [
         ruler: "Pelage polaire Husky",
         weight: "Poids adulte en cours d'estimation",
         parents: "Parents : SHANE & SKY",
-        readyDate: "Disponible à la réservation",
+        readyDate: "Réservé",
         age: "Né le 2 octobre 2026",
         birthDate: "2026-10-02",
         description:
@@ -403,7 +407,7 @@ const puppiesUnsorted: Puppy[] = [
         price: 3500,
         priceCurrency: "EUR",
         isReserved: false,
-        updatedAt: "2026-11-12",
+        updatedAt: "2026-11-23",
         coat: "Pomsky F4 (ADN Poméranian / Husky)",
         color: "Bleu et blanc",
         sexe: "Mâle",
@@ -431,8 +435,8 @@ const puppiesUnsorted: Puppy[] = [
             "2026-10/pomsky-male-sirius/webp/sirius-pomsky-bleu-20261112-3.webp"
         ], "jpeg", "Sirius, mâle Pomsky miniature bleu et blanc aux yeux vairons, masque bandit et pelage polaire Husky", "contain"),
         video: {
-            src: "/pages/puppies/2026-10/pomsky-femelle-bella/video/bella-1951-20261103.mp4",
-            poster: "/pages/puppies/2026-10/pomsky-femelle-bella/webp/bella-pomsky-bleue-masque-bandit-1.webp"
+            src: "/pages/puppies/2026-10/pomsky-male-sirius/video/sirius-2504-20261123.mp4",
+            poster: "/pages/puppies/2026-10/pomsky-male-sirius/webp/sirius-pomsky-bleu-20261112-1.webp"
         },
         linkTo: "/contact"
     },
@@ -440,8 +444,8 @@ const puppiesUnsorted: Puppy[] = [
         name: "BELLA",
         price: 3500,
         priceCurrency: "EUR",
-        isReserved: false,
-        updatedAt: "2026-11-12",
+        isReserved: true,
+        updatedAt: "2026-11-23",
         coat: "Pomsky F4 (ADN Poméranian / Husky)",
         color: "Bleu et blanc",
         sexe: "Femelle",
@@ -449,7 +453,7 @@ const puppiesUnsorted: Puppy[] = [
         ruler: "Pelage polaire Husky",
         weight: "Poids adulte en cours d'estimation",
         parents: "Parents : SHANE & SKY",
-        readyDate: "Disponible à la réservation",
+        readyDate: "Réservée",
         age: "Née le 2 octobre 2026",
         birthDate: "2026-10-02",
         description:
@@ -483,7 +487,7 @@ const puppiesUnsorted: Puppy[] = [
         price: 3000,
         priceCurrency: "EUR",
         isReserved: false,
-        updatedAt: "2026-11-12",
+        updatedAt: "2026-11-23",
         coat: "Pomsky F4 (ADN Poméranian / Husky)",
         color: "Blanc polaire",
         sexe: "Femelle",
@@ -511,6 +515,10 @@ const puppiesUnsorted: Puppy[] = [
             "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261112-4.webp",
             "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261112-5.webp"
         ], "jpeg", "Arctic, femelle Pomsky miniature blanche polaire aux yeux bleus et au pelage polaire Husky", "contain"),
+        video: {
+            src: "/pages/puppies/2026-10/pomsky-femelle-arctic/video/arctic-2513-20261123.mp4",
+            poster: "/pages/puppies/2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261112-1.webp"
+        },
         linkTo: "/contact"
     },
     {
@@ -518,7 +526,7 @@ const puppiesUnsorted: Puppy[] = [
         price: 3000,
         priceCurrency: "EUR",
         isReserved: false,
-        updatedAt: "2026-11-12",
+        updatedAt: "2026-11-23",
         coat: "Pomsky F4 (ADN Poméranian / Husky)",
         color: "Blanc polaire",
         sexe: "Femelle",
@@ -545,7 +553,7 @@ const puppiesUnsorted: Puppy[] = [
             "2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-20261112-3.webp"
         ], "jpeg", "Snow, femelle Pomsky miniature blanche polaire aux yeux bleus et au pelage fluffy", "contain"),
         video: {
-            src: "/pages/puppies/2026-10/pomsky-femelle-snow/video/snow-1940-20261103.mp4",
+            src: "/pages/puppies/2026-10/pomsky-femelle-snow/video/snow-2498-20261123.mp4",
             poster: "/pages/puppies/2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-1.webp"
         },
         linkTo: "/contact"
