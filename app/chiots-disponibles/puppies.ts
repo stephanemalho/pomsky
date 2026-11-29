@@ -407,7 +407,7 @@ const puppiesUnsorted: Puppy[] = [
         price: 3500,
         priceCurrency: "EUR",
         isReserved: false,
-        updatedAt: "2026-11-23",
+        updatedAt: "2026-11-29",
         coat: "Pomsky F4 (ADN Poméranian / Husky)",
         color: "Bleu et blanc",
         sexe: "Mâle",
@@ -430,13 +430,15 @@ const puppiesUnsorted: Puppy[] = [
         ],
         health: defaultHealth,
         images: puppyImages("SIRIUS", [
-            "2026-10/pomsky-male-sirius/webp/sirius-pomsky-bleu-20261112-1.webp",
-            "2026-10/pomsky-male-sirius/webp/sirius-pomsky-bleu-20261112-2.webp",
-            "2026-10/pomsky-male-sirius/webp/sirius-pomsky-bleu-20261112-3.webp"
+            "2026-10/pomsky-male-sirius/webp/sirius-pomsky-bleu-20261129-1.webp",
+            "2026-10/pomsky-male-sirius/webp/sirius-pomsky-bleu-20261129-2.webp",
+            "2026-10/pomsky-male-sirius/webp/sirius-pomsky-bleu-20261129-3.webp",
+            "2026-10/pomsky-male-sirius/webp/sirius-pomsky-bleu-20261129-4.webp",
+            "2026-10/pomsky-male-sirius/webp/sirius-pomsky-bleu-20261129-5.webp"
         ], "jpeg", "Sirius, mâle Pomsky miniature bleu et blanc aux yeux vairons, masque bandit et pelage polaire Husky", "contain"),
         video: {
             src: "/pages/puppies/2026-10/pomsky-male-sirius/video/sirius-2504-20261123.mp4",
-            poster: "/pages/puppies/2026-10/pomsky-male-sirius/webp/sirius-pomsky-bleu-20261112-1.webp"
+            poster: "/pages/puppies/2026-10/pomsky-male-sirius/webp/sirius-pomsky-bleu-20261129-1.webp"
         },
         linkTo: "/contact"
     },
@@ -487,7 +489,7 @@ const puppiesUnsorted: Puppy[] = [
         price: 3000,
         priceCurrency: "EUR",
         isReserved: false,
-        updatedAt: "2026-11-23",
+        updatedAt: "2026-11-29",
         coat: "Pomsky F4 (ADN Poméranian / Husky)",
         color: "Blanc polaire",
         sexe: "Femelle",
@@ -509,15 +511,18 @@ const puppiesUnsorted: Puppy[] = [
         ],
         health: defaultHealth,
         images: puppyImages("ARCTIC", [
-            "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261112-1.webp",
-            "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261112-2.webp",
-            "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261112-3.webp",
-            "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261112-4.webp",
-            "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261112-5.webp"
+            "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261129-8.webp",
+            "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261129-1.webp",
+            "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261129-2.webp",
+            "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261129-3.webp",
+            "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261129-4.webp",
+            "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261129-5.webp",
+            "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261129-6.webp",
+            "2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261129-7.webp"
         ], "jpeg", "Arctic, femelle Pomsky miniature blanche polaire aux yeux bleus et au pelage polaire Husky", "contain"),
         video: {
             src: "/pages/puppies/2026-10/pomsky-femelle-arctic/video/arctic-2513-20261123.mp4",
-            poster: "/pages/puppies/2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261112-1.webp"
+            poster: "/pages/puppies/2026-10/pomsky-femelle-arctic/webp/arctic-pomsky-blanche-polaire-20261129-1.webp"
         },
         linkTo: "/contact"
     },
@@ -526,7 +531,7 @@ const puppiesUnsorted: Puppy[] = [
         price: 3000,
         priceCurrency: "EUR",
         isReserved: false,
-        updatedAt: "2026-11-23",
+        updatedAt: "2026-11-29",
         coat: "Pomsky F4 (ADN Poméranian / Husky)",
         color: "Blanc polaire",
         sexe: "Femelle",
@@ -548,13 +553,17 @@ const puppiesUnsorted: Puppy[] = [
         ],
         health: defaultHealth,
         images: puppyImages("SNOW", [
-            "2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-20261112-1.webp",
-            "2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-20261112-2.webp",
-            "2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-20261112-3.webp"
+            "2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-20261129-1.webp",
+            "2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-20261129-2.webp",
+            "2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-20261129-3.webp",
+            "2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-20261129-4.webp",
+            "2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-20261129-5.webp",
+            "2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-20261129-6.webp",
+            "2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-20261129-7.webp"
         ], "jpeg", "Snow, femelle Pomsky miniature blanche polaire aux yeux bleus et au pelage fluffy", "contain"),
         video: {
             src: "/pages/puppies/2026-10/pomsky-femelle-snow/video/snow-2498-20261123.mp4",
-            poster: "/pages/puppies/2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-1.webp"
+            poster: "/pages/puppies/2026-10/pomsky-femelle-snow/webp/snow-pomsky-blanche-polaire-20261129-1.webp"
         },
         linkTo: "/contact"
     },
