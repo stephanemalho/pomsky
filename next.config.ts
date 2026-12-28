@@ -76,7 +76,7 @@ const nextConfig: NextConfig = {
             { source: "/chiots-disponibles/luna", destination: "/chiots-disponibles/noxy", permanent: true },
             {
                 source: "/chiots-disponibles/aki-blue",
-                destination: "/chiots-disponibles/sirius",
+                destination: "/chiots-disponibles",
                 permanent: true
             },
             {
@@ -113,6 +113,11 @@ const nextConfig: NextConfig = {
             },
             {
                 source: "/chiots-disponibles/star",
+                destination: "/chiots-disponibles",
+                permanent: true
+            },
+            {
+                source: "/chiots-disponibles/bella-f6",
                 destination: "/chiots-disponibles",
                 permanent: true
             },
@@ -193,11 +198,6 @@ const nextConfig: NextConfig = {
             },
             {
                 source: "/chiots-disponibles/amarok",
-                destination: "/chiots-disponibles",
-                permanent: true
-            },
-            {
-                source: "/chiots-disponibles/ambre",
                 destination: "/chiots-disponibles",
                 permanent: true
             },

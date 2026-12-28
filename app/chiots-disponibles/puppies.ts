@@ -17,6 +17,7 @@ export type Puppy = {
     weight: string;
     parents: string;
     readyDate: string;
+    departureDate?: string;
     age: string;
     size: string;
     ruler: string;
@@ -38,6 +39,7 @@ export type Puppy = {
     availableFrom?: string;
     updatedAt?: string;
     pedigree?: string;
+    parentDnaTests?: string;
 };
 
 export type LitterCertification = {
@@ -272,7 +274,179 @@ export const litterCertifications: LitterCertification[] = [
     }
 ];
 
+export const bambouChouchouDepartureDate = "4 février 2027";
+
 const puppiesUnsorted: Puppy[] = [
+    {
+        name: "PEARL",
+        updatedAt: "2026-12-28",
+        coat: "Spitz nain Poméranien à marquage Husky",
+        color: "Noir et blanc",
+        sexe: "Femelle",
+        size: "Spitz nain Poméranien",
+        ruler: "Marquage Husky",
+        weight: "Poids adulte à préciser",
+        parents: "Parents : TEMPÊTE & INUK",
+        parentDnaTests: "Embark",
+        readyDate: "Disponible à la réservation",
+        age: "Née le 14 novembre 2026",
+        birthDate: "2026-11-14",
+        departureDate: "2 février 2027",
+        description:
+            "Pearl est une femelle Spitz nain Poméranien née le 14 novembre 2026. Son marquage Husky se reconnaît aux deux touches de blanc au-dessus des yeux et au masque sombre qui descend vers son museau. Elle a le même caractère que son frère Cheppy. Leurs parents, Tempête et Inuk, ont tous les deux passé un test ADN Embark.",
+        highlights: ["Femelle", "Spitz nain Poméranien", "Noir et blanc", "Marquage Husky"],
+        images: puppyImages("Pearl", [
+            "pearl-pomeranien-1.webp",
+            "pearl-pomeranien-2.webp",
+        ], "jpeg", "Pearl, femelle Spitz nain Poméranien à marquage Husky, assise dans un décor de Noël", "contain"),
+        linkTo: "/contact",
+    },
+    {
+        name: "CHEPPY",
+        updatedAt: "2026-12-28",
+        coat: "Spitz nain Poméranien à marquage Husky",
+        color: "Bleu et blanc",
+        sexe: "Mâle",
+        size: "Spitz nain Poméranien",
+        ruler: "Marquage Husky",
+        weight: "Poids adulte à préciser",
+        parents: "Parents : TEMPÊTE & INUK",
+        parentDnaTests: "Embark",
+        readyDate: "Disponible à la réservation",
+        age: "Né le 14 novembre 2026",
+        birthDate: "2026-11-14",
+        description:
+            "Cheppy est un mâle Spitz nain Poméranien. Son marquage Husky se dessine sur sa robe bleue et blanche. Deux petites marques claires soulignent ses sourcils et le blanc de ses joues se prolonge sur son poitrail et ses pattes avant. Ses parents, Tempête et Inuk, ont tous les deux passé un test ADN Embark.",
+        highlights: ["Mâle", "Spitz nain Poméranien", "Bleu et blanc", "Marquage Husky"],
+        images: puppyImages("Cheppy", [
+            "cheppy-pomeranien-1.webp",
+            "cheppy-pomeranien-2.webp",
+        ], "jpeg", "Cheppy, Spitz nain Poméranien bleu et blanc à marquage Husky, vu de face", "contain"),
+        linkTo: "/contact",
+    },
+    {
+        name: "YUMI",
+        isReserved: true,
+        updatedAt: "2026-12-28",
+        coat: "Pomsky F6",
+        color: "Chocolat et blanc",
+        sexe: "Femelle",
+        size: "Format à préciser",
+        ruler: "Pelage fluffy",
+        weight: "Poids adulte à préciser",
+        parents: "Parents : BAMBOU & CHOUCHOU",
+        readyDate: "Réservée",
+        age: "Née le 3 décembre 2026",
+        birthDate: "2026-12-03",
+        departureDate: bambouChouchouDepartureDate,
+        parentDnaTests: "Embark et Antagène",
+        description:
+            "Yumi est une femelle Pomsky F6 née le 3 décembre 2026. Deux petites touches de blanc au-dessus de ses yeux marron clair aux reflets ambrés se détachent sur son masque chocolat. Son pelage fluffy forme une collerette blanche autour de ses joues. Sa mère Bambou et son père Apache, dit Chouchou, ont tous deux passé les tests ADN Embark et Antagène.",
+        highlights: ["Pomsky F6", "Robe chocolat et blanche", "Yeux marron clair aux reflets ambrés", "Pelage fluffy"],
+        images: puppyImages("Yumi", [
+            "yumi-pomsky-f6-1.webp",
+            "yumi-pomsky-f6-2.webp",
+            "yumi-pomsky-f6-3.webp",
+            "yumi-pomsky-f6-4.webp",
+            "yumi-pomsky-f6-5.webp",
+            "yumi-pomsky-f6-6.webp",
+        ], "jpeg", "Yumi, femelle Pomsky F6 chocolat et blanche, une patte sur le bord de son panier à carreaux rouges", "contain"),
+        video: {
+            src: "/pages/puppies/yumi-pomsky-f6.mp4",
+            poster: "/pages/puppies/yumi-pomsky-f6-1.webp",
+        },
+        linkTo: "/contact",
+    },
+    {
+        name: "BELLA",
+        isReserved: true,
+        updatedAt: "2026-12-28",
+        coat: "Pomsky F6",
+        color: "Noir et blanc",
+        sexe: "Femelle",
+        size: "Format à préciser",
+        ruler: "Pelage fluffy",
+        weight: "Poids adulte à préciser",
+        parents: "Parents : BAMBOU & CHOUCHOU",
+        readyDate: "Réservée",
+        age: "Née le 3 décembre 2026",
+        birthDate: "2026-12-03",
+        departureDate: bambouChouchouDepartureDate,
+        parentDnaTests: "Embark et Antagène",
+        description:
+            "Bella est une femelle Pomsky F6 née le 3 décembre 2026. Son pelage fluffy est noir et blanc. Une large marque blanche en forme de cœur se dessine sur son front, juste au-dessus du masque noir qui encadre ses yeux bleus. Sa mère Bambou et son père Apache, dit Chouchou, ont tous deux passé les tests ADN Embark et Antagène.",
+        highlights: ["Pomsky F6", "Robe noire et blanche", "Yeux bleus", "Pelage fluffy"],
+        images: puppyImages("Bella", [
+            "bella-pomsky-f6-1.webp",
+            "bella-pomsky-f6-2.webp",
+            "bella-pomsky-f6-3.webp",
+            "bella-pomsky-f6-4.webp",
+        ], "jpeg", "Bella, femelle Pomsky F6 noire et blanche aux yeux bleus, de face dans son panier à carreaux rouges", "contain"),
+        linkTo: "/contact",
+    },
+    {
+        name: "AMBRE",
+        updatedAt: "2026-12-28",
+        coat: "Pomsky F6",
+        color: "Chocolat",
+        sexe: "Femelle",
+        size: "Format à préciser",
+        ruler: "Pelage fluffy",
+        weight: "Poids adulte à préciser",
+        parents: "Parents : BAMBOU & CHOUCHOU",
+        readyDate: "Disponible à la réservation",
+        age: "Née le 3 décembre 2026",
+        birthDate: "2026-12-03",
+        departureDate: bambouChouchouDepartureDate,
+        parentDnaTests: "Embark et Antagène",
+        description:
+            "Ambre est une femelle Pomsky F6 née le 3 décembre 2026. Deux marques chocolat soulignent ses yeux bleus, de chaque côté d’une large bande blanche qui descend jusqu’au museau. Son pelage fluffy forme une collerette claire autour de ses joues. Sa mère Bambou et son père Apache, dit Chouchou, ont tous deux passé les tests ADN Embark et Antagène.",
+        highlights: ["Pomsky F6", "Robe chocolat", "Yeux bleus", "Pelage fluffy"],
+        images: puppyImages("Ambre", [
+            "ambre-pomsky-f6-1.webp",
+            "ambre-pomsky-f6-2.webp",
+            "ambre-pomsky-f6-3.webp",
+            "ambre-pomsky-f6-4.webp",
+            "ambre-pomsky-f6-5.webp",
+        ], "jpeg", "Ambre, femelle Pomsky F6 chocolat aux yeux bleus, dans son panier à carreaux rouges", "contain"),
+        video: {
+            src: "/pages/puppies/ambre-pomsky-f6.mp4",
+            poster: "/pages/puppies/ambre-pomsky-f6-1.webp",
+        },
+        linkTo: "/contact",
+    },
+    {
+        name: "ANOKI",
+        updatedAt: "2026-12-28",
+        coat: "Pomsky F6",
+        color: "Noir et blanc",
+        sexe: "Mâle",
+        size: "Toy ou Miniature (estimation)",
+        ruler: "Pelage fluffy",
+        weight: "Poids adulte à préciser",
+        parents: "Parents : BAMBOU & CHOUCHOU",
+        readyDate: "Disponible à la réservation",
+        age: "Né le 3 décembre 2026",
+        birthDate: "2026-12-03",
+        departureDate: bambouChouchouDepartureDate,
+        pedigree: "Fédération Française du Pomsky (FFP)",
+        parentDnaTests: "Embark et Antagène",
+        description:
+            "Anoki est un mâle Pomsky F6 né le 3 décembre 2026. Son masque noir met en valeur ses yeux bleus. Une large bande blanche descend de son front jusqu’au museau. Son pelage fluffy est particulièrement fourni autour des joues et du poitrail. À l’âge adulte, Anoki devrait être de format Toy ou Miniature. Il possède un pedigree FFP. Sa mère Bambou et son père Apache, dit Chouchou, ont tous deux passé les tests ADN Embark et Antagène.",
+        highlights: ["Pomsky F6", "Robe noire et blanche", "Yeux bleus", "Pelage fluffy", "Masque de type Husky"],
+        images: puppyImages("Anoki", [
+            "anoki-pomsky-f6-1.webp",
+            "anoki-pomsky-f6-2.webp",
+            "anoki-pomsky-f6-3.webp",
+            "anoki-pomsky-f6-4.webp",
+            "anoki-pomsky-f6-5.webp",
+        ], "jpeg", "Anoki, chiot Pomsky F6 noir et blanc, les pattes sur le bord de son panier à carreaux rouges", "contain"),
+        video: {
+            src: "/pages/puppies/anoki-pomsky-f6.mp4",
+            poster: "/pages/puppies/anoki-pomsky-f6-1.webp",
+        },
+        linkTo: "/contact",
+    },
 {
     "name": "NOXY",
     "coat": "Spitz nain Poméranien à marquage Husky",
@@ -406,8 +580,8 @@ const puppiesUnsorted: Puppy[] = [
         name: "SIRIUS",
         price: 3500,
         priceCurrency: "EUR",
-        isReserved: false,
-        updatedAt: "2026-11-29",
+        isReserved: true,
+        updatedAt: "2026-12-28",
         coat: "Pomsky F4 (ADN Poméranian / Husky)",
         color: "Bleu et blanc",
         sexe: "Mâle",
@@ -415,7 +589,7 @@ const puppiesUnsorted: Puppy[] = [
         ruler: "Pelage polaire Husky",
         weight: "Poids adulte en cours d'estimation",
         parents: "Parents : SHANE & SKY",
-        readyDate: "Disponible à la réservation",
+        readyDate: "Réservé",
         age: "Né le 2 octobre 2026",
         birthDate: "2026-10-02",
         description:
@@ -443,53 +617,11 @@ const puppiesUnsorted: Puppy[] = [
         linkTo: "/contact"
     },
     {
-        name: "BELLA",
-        price: 3500,
-        priceCurrency: "EUR",
-        isReserved: true,
-        updatedAt: "2026-11-23",
-        coat: "Pomsky F4 (ADN Poméranian / Husky)",
-        color: "Bleu et blanc",
-        sexe: "Femelle",
-        size: "Miniature",
-        ruler: "Pelage polaire Husky",
-        weight: "Poids adulte en cours d'estimation",
-        parents: "Parents : SHANE & SKY",
-        readyDate: "Réservée",
-        age: "Née le 2 octobre 2026",
-        birthDate: "2026-10-02",
-        description:
-            "Bella est une femelle Pomsky F4 née le 2 octobre 2026, issue de Shane et Sky. Sa robe rare bleue et blanche se distingue par un masque fleur de lys qui met en valeur ses yeux bleus. Son pelage polaire de type Husky lui donne une allure nordique. Son format adulte est estimé miniature.",
-        highlights: [
-            "Femelle",
-            "Robe rare bleue et blanche",
-            "Yeux bleus",
-            "Masque fleur de lys",
-            "Pelage polaire Husky",
-            "Taille miniature à l'âge adulte"
-        ],
-        health: defaultHealth,
-        images: puppyImages("BELLA", [
-            "2026-10/pomsky-femelle-bella/webp/bella-pomsky-bleue-20261112-1.webp",
-            "2026-10/pomsky-femelle-bella/webp/bella-pomsky-bleue-20261112-2.webp",
-            "2026-10/pomsky-femelle-bella/webp/bella-pomsky-bleue-20261112-3.webp",
-            "2026-10/pomsky-femelle-bella/webp/bella-pomsky-bleue-20261112-4.webp",
-            "2026-10/pomsky-femelle-bella/webp/bella-pomsky-bleue-20261112-5.webp",
-            "2026-10/pomsky-femelle-bella/webp/bella-pomsky-bleue-20261112-6.webp",
-            "2026-10/pomsky-femelle-bella/webp/bella-pomsky-bleue-20261112-7.webp"
-        ], "jpeg", "Bella, femelle Pomsky miniature bleue et blanche aux yeux bleus, masque fleur de lys et pelage polaire Husky", "contain"),
-        video: {
-            src: "/pages/puppies/2026-10/pomsky-male-sirius/video/sirius-1943-20261103.mp4",
-            poster: "/pages/puppies/2026-10/pomsky-male-sirius/webp/sirius-pomsky-bleu-3.webp"
-        },
-        linkTo: "/contact"
-    },
-    {
         name: "ARCTIC",
         price: 3000,
         priceCurrency: "EUR",
-        isReserved: false,
-        updatedAt: "2026-11-29",
+        isReserved: true,
+        updatedAt: "2026-12-28",
         coat: "Pomsky F4 (ADN Poméranian / Husky)",
         color: "Blanc polaire",
         sexe: "Femelle",
@@ -497,7 +629,7 @@ const puppiesUnsorted: Puppy[] = [
         ruler: "Pelage polaire Husky",
         weight: "Poids adulte en cours d'estimation",
         parents: "Parents : SHANE & SKY",
-        readyDate: "Disponible à la réservation",
+        readyDate: "Réservée",
         age: "Née le 2 octobre 2026",
         birthDate: "2026-10-02",
         description:
@@ -530,8 +662,8 @@ const puppiesUnsorted: Puppy[] = [
         name: "SNOW",
         price: 3000,
         priceCurrency: "EUR",
-        isReserved: false,
-        updatedAt: "2026-11-29",
+        isReserved: true,
+        updatedAt: "2026-12-28",
         coat: "Pomsky F4 (ADN Poméranian / Husky)",
         color: "Blanc polaire",
         sexe: "Femelle",
@@ -539,7 +671,7 @@ const puppiesUnsorted: Puppy[] = [
         ruler: "Pelage fluffy",
         weight: "Poids adulte en cours d'estimation",
         parents: "Parents : SHANE & SKY",
-        readyDate: "Disponible à la réservation",
+        readyDate: "Réservée",
         age: "Née le 2 octobre 2026",
         birthDate: "2026-10-02",
         description:
@@ -880,11 +1012,15 @@ function getLitterBirthDateForPuppy(puppy: Puppy) {
     );
 }
 
-export const puppySharedHighlights = ["Pédigrée FFP", "Test ADN Embark", "Parents purs Pomsky"];
+export function getPuppyHighlights(puppy: Puppy) {
+    const dna = puppy.parentDnaTests ? `Tests ADN des parents : ${puppy.parentDnaTests}` : "Test ADN Embark";
+    if (!puppy.coat.startsWith("Pomsky")) return puppy.parentDnaTests ? [dna] : [];
+    return ["Pédigrée FFP", dna, "Parents purs Pomsky"];
+}
 
 export const puppies: Puppy[] = puppiesUnsorted.map((puppy) => ({
     ...puppy,
-    highlights: [...new Set([...puppy.highlights, ...(puppy.coat.startsWith("Pomsky") ? puppySharedHighlights : [])])],
+    highlights: [...new Set([...puppy.highlights, ...getPuppyHighlights(puppy)])],
 })).sort((a, b) => {
     const featuredOrder = ["ATLAS"];
     const priority = (puppy: Puppy) => {

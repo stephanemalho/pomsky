@@ -300,6 +300,7 @@ export default async function PuppyDetailPage({ params }: PuppyPageProps) {
                                             { icon: FileText, iconColor: "text-indigo-600 dark:text-indigo-400", label: "Pédigrée", value: puppy.pedigree ?? (getPuppyBreed(puppy) === "Pomsky" ? "Fédération Française du Pomsky" : "Non LOF") },
                                             { icon: Calendar, iconColor: "text-amber-600 dark:text-amber-400", label: "Disponibilité", value: puppy.readyDate },
                                             { icon: PawPrint, iconColor: "text-violet-600 dark:text-violet-400", label: "Naissance", value: puppy.age },
+                                            ...(puppy.departureDate ? [{ icon: Calendar, iconColor: "text-amber-600 dark:text-amber-400", label: "Départ", value: puppy.departureDate }] : []),
                                             { icon: Weight, iconColor: "text-teal-600 dark:text-teal-400", label: "Poids estimé", value: puppy.weight },
                                             { icon: BadgeCheck, iconColor: "text-blue-600 dark:text-blue-400", label: "Format", value: puppy.size },
                                             { icon: ShieldCheck, iconColor: "text-emerald-600 dark:text-emerald-400", label: "Pelage", value: puppy.ruler },

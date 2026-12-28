@@ -11,6 +11,26 @@ function getReproductorAnchorId(name: string) {
 }
 
 export const puppyParentProfilesByLabel: Record<string, PuppyParentProfile[]> = {
+    "Parents : TEMPÊTE & INUK": [
+        { role: "Mère", name: "Tempête", image: "/pages/reproducteurs/tempete-pomeranien-marquage-husky-1.webp", description: "Femelle Spitz nain Poméranien à marquage Husky", href: "/femelles-reproductrices#tempête-poméranien" },
+        { role: "Père", name: "Inuk", image: "/pages/reproducteurs/inuk-pomeranien-bleu-5.webp", description: "Mâle Spitz nain Poméranien bleu", href: "/femelles-reproductrices#inuk" },
+    ],
+    "Parents : BAMBOU & CHOUCHOU": [
+        {
+            role: "Mère",
+            name: "Bambou",
+            image: "/pages/reproducteurs/bambou-pomsky-toy-f5-2.webp",
+            description: "Femelle Pomsky Toy F5",
+            href: "/femelles-reproductrices#bambou",
+        },
+        {
+            role: "Père",
+            name: "Apache dit Chouchou",
+            image: "/pages/reproducteurs/apache-pomsky-toy-micro-f5-2.webp",
+            description: "Mâle Pomsky Toy Micro F5",
+            href: "/femelles-reproductrices#apache",
+        },
+    ],
     "Parents : BULLE & LEGENDE": [
         { role: "Mère", name: "Bulle", image: "/pages/reproducteurs/bulle-pomeranien-marquage-husky-1.webp", description: "Femelle Spitz nain Poméranien à marquage Husky", href: "/femelles-reproductrices#bulle-poméranien" },
         { role: "Père", name: "Légende", image: "/pages/reproducteurs/legende-pomeranien-marquage-husky-7.webp", description: "Mâle Spitz nain Poméranien à marquage Husky", href: "/femelles-reproductrices#legende" },

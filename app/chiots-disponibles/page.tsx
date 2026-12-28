@@ -39,7 +39,7 @@ import {
     generateStructuredDataGraph,
     generateWebPageSchema,
 } from "@/lib/schema-generators";
-import { getPuppyBreed, litterCertifications, puppies, puppySharedHighlights, type Puppy } from "./puppies";
+import { bambouChouchouDepartureDate, getPuppyBreed, getPuppyHighlights, litterCertifications, puppies, type Puppy } from "./puppies";
 import { PuppyBreedBadge } from "./puppy-breed-badge";
 import { getPuppyParentProfiles } from "./puppy-parents";
 import {
@@ -53,6 +53,37 @@ import {
     getPuppyStatusLabel,
     getPuppyUrl,
 } from "./puppy-seo";
+
+const upcomingLitters = [
+    {
+        title: "Charm & Willow",
+        breed: "POMSKY TOY",
+        date: "Naissance prévue vers la mi-janvier 2027",
+        parents: [
+            { name: "Charm", role: "Père", image: "/pages/reproducteurs/charm-de-face.webp", anchor: "charm" },
+            { name: "Willow (Pomsky)", role: "Mère", image: "/WILLOW-pomsky-toy-f2.webp", anchor: "willow" },
+        ],
+    },
+    {
+        title: "Chouchou & Akasha",
+        breed: "POMSKY",
+        date: "Naissance prévue en février 2027",
+        parents: [
+            { name: "Chouchou", role: "Père", image: "/pages/reproducteurs/apache-pomsky-toy-micro-f5-2.webp", anchor: "apache" },
+            { name: "Akasha", role: "Mère", image: "/pages/reproducteurs/akasha-pomsky-toy-f4-1.webp", anchor: "akasha" },
+        ],
+    },
+    {
+        title: "Izzy & Balto",
+        breed: "POMSKY",
+        date: "Naissance prévue en février 2027",
+        square: true,
+        parents: [
+            { name: "Izzy", role: "Mère", image: "/pages/reproducteurs/izzy-pomsky-toy-micro-f4-plus-2.webp", anchor: "izzy" },
+            { name: "Balto", role: "Père", image: "/pages/reproducteurs/balto-pomsky-f4-plus.webp", anchor: "balto" },
+        ],
+    },
+];
 
 const puppiesOgImage = "/pages/puppies/pomsky-f4-inuk-1-6semaine.jpeg";
 const puppiesOgImageWebp = "/pages/puppies/pomsky-f4-inuk-1-6semaine.webp";
@@ -135,7 +166,10 @@ export default function NosChiotsPage() {
     const pageLastModValue = sitemapPages.find((page) => page.url === siteConfig.pages.puppies)?.lastmod;
     const visiblePuppies = puppies
         .filter((puppy) => !puppy.isAdopted)
-        .sort((a, b) => Number(Boolean(a.isReserved)) - Number(Boolean(b.isReserved)));
+        .sort((a, b) =>
+            Number(getPuppyBreed(b) === "Pomsky") - Number(getPuppyBreed(a) === "Pomsky")
+            || Number(Boolean(a.isReserved)) - Number(Boolean(b.isReserved))
+        );
     const availablePuppies = visiblePuppies.filter((puppy) => !puppy.isReserved);
     const puppyListSchema = buildPuppyItemListStructuredData(visiblePuppies);
     const puppyCatalogSchema = generatePuppyCatalogSchema(
@@ -278,7 +312,7 @@ export default function NosChiotsPage() {
                                                         ) : null}
                                                         <Badge variant="secondary">{puppy.parents.replace("Parents : ", "")}</Badge>
                                                         <Badge variant="outline">{puppy.size}</Badge>
-                                                        {getPuppyBreed(puppy) === "Pomsky" && puppySharedHighlights.map((label) => (
+                                                        {getPuppyHighlights(puppy).map((label) => (
                                                             <Badge key={label} variant="outline">{label}</Badge>
                                                         ))}
                                                         {certification ? (
@@ -373,16 +407,39 @@ export default function NosChiotsPage() {
                         </div>
                     </section>
 
+                    <section aria-labelledby="naissances-a-venir" className="mb-12 space-y-6">
+                        <h2 id="naissances-a-venir" className="text-2xl font-bold md:text-3xl">Naissances à venir</h2>
+                        {upcomingLitters.map((litter) => (
+                            <article key={litter.title} className="rounded-3xl border border-primary/20 bg-primary/5 p-4 text-center md:p-8">
+                                <Badge variant="outline" className="border-primary text-primary">{litter.breed}</Badge>
+                                <h3 className="mt-3 text-xl font-bold md:text-2xl">{litter.title}</h3>
+                                <p className="mt-2 font-medium">{litter.date}</p>
+                                <div className="relative mx-auto mt-5 grid max-w-4xl grid-cols-2 gap-1">
+                                    {litter.parents.map((parent, index) => (
+                                        <Link key={parent.anchor} href={`/femelles-reproductrices#${parent.anchor}`} className="group">
+                                            <Image src={parent.image} alt="" width={1300} height={868} sizes="(max-width: 960px) 45vw, 448px" className={`w-full object-cover ${litter.square ? "aspect-square" : "aspect-3/2"} ${index === 0 ? "rounded-l-2xl" : "rounded-r-2xl"} ${parent.anchor === "balto" ? "object-top" : ""}`} />
+                                            <span className="mt-2 block text-sm group-hover:underline">{parent.role} · {parent.name}</span>
+                                        </Link>
+                                    ))}
+                                    <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 bottom-7 flex items-center justify-center">
+                                        <Heart className="size-8 rounded-full bg-background fill-primary p-2 text-primary md:size-12 md:p-3" />
+                                    </span>
+                                </div>
+                                <Link href="/contact" className="mt-5 inline-flex rounded-full bg-primary px-6 py-3 font-semibold text-primary-foreground transition-opacity hover:opacity-90">Se renseigner sur cette portée</Link>
+                            </article>
+                        ))}
+                    </section>
+
                     <section aria-labelledby="portees-annoncees" className="mb-12 space-y-6">
                         <h2 id="portees-annoncees" className="text-2xl font-bold md:text-3xl">Nos portées annoncées</h2>
                         {[
                             {
                                 id: "inuk-tempete",
                                 breed: "SPITZ NAIN POMÉRANIEN · MARQUAGE HUSKY",
-                                title: "Inuk & Tempête : 4 chiots attendus",
-                                text: "Une portée de 4 chiots Poméraniens à marquage Husky est attendue à partir du 13 novembre 2026.",
-                                date: "2026-11-13",
-                                dateLabel: "À partir du 13 novembre 2026",
+                                title: "Inuk & Tempête",
+                                text: "Pearl et son frère Cheppy sont deux Spitz nains Poméraniens à marquage Husky. Cheppy a une robe bleue et blanche. Pearl pourra rejoindre sa famille le 2 février 2027.",
+                                date: "2026-11-14",
+                                dateLabel: "Naissance le 14 novembre 2026",
                                 parents: [
                                     { name: "Inuk", role: "Père", image: "/pages/reproducteurs/inuk-pomeranien-bleu-5.webp", anchor: "inuk" },
                                     { name: "Tempête", role: "Mère", image: "/pages/reproducteurs/tempete-pomeranien-marquage-husky-1.webp", anchor: "tempête-poméranien" },
@@ -390,11 +447,11 @@ export default function NosChiotsPage() {
                             },
                             {
                                 id: "bambou-apache",
-                                breed: "POMSKY TOY / MICRO",
+                                breed: "POMSKY F6",
                                 title: "Bambou & Apache dit Chouchou",
-                                text: "Nous annonçons une portée de Pomsky de format Toy à Micro, issue de Bambou et de notre mâle Apache dit Chouchou, avec une naissance prévue le 5 décembre 2026.",
-                                date: "2026-12-05",
-                                dateLabel: "Naissance prévue le 5 décembre 2026",
+                                text: `Les quatre chiots Pomsky F6 ont un pelage fluffy. Yumi se distingue par sa robe chocolat et blanche et ses yeux marron clair aux reflets ambrés. Les trois autres ont les yeux bleus. Ambre a une robe chocolat, Anoki et Bella une robe noire et blanche. Bella et Yumi sont déjà réservées. Le départ des chiots est prévu le ${bambouChouchouDepartureDate}.`,
+                                date: "2026-12-03",
+                                dateLabel: "Naissance le 3 décembre 2026",
                                 parents: [
                                     { name: "Bambou", role: "Mère", image: "/pages/reproducteurs/bambou-pomsky-toy-f5-2.webp", anchor: "bambou" },
                                     { name: "Apache dit Chouchou", role: "Père", image: "/pages/reproducteurs/apache-pomsky-toy-micro-f5-2.webp", anchor: "apache" },
