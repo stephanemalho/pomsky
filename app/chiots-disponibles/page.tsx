@@ -167,8 +167,8 @@ export default function NosChiotsPage() {
     const visiblePuppies = puppies
         .filter((puppy) => !puppy.isAdopted)
         .sort((a, b) =>
-            Number(getPuppyBreed(b) === "Pomsky") - Number(getPuppyBreed(a) === "Pomsky")
-            || Number(Boolean(a.isReserved)) - Number(Boolean(b.isReserved))
+            Number(Boolean(a.isReserved)) - Number(Boolean(b.isReserved))
+            || Number(getPuppyBreed(b) === "Pomsky") - Number(getPuppyBreed(a) === "Pomsky")
         );
     const availablePuppies = visiblePuppies.filter((puppy) => !puppy.isReserved);
     const puppyListSchema = buildPuppyItemListStructuredData(visiblePuppies);
