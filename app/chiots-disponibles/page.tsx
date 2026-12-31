@@ -260,7 +260,7 @@ export default function NosChiotsPage() {
                                         <h2 className="mt-8 border-t pt-8 text-2xl font-bold md:text-3xl">Chiots réservés</h2>
                                     )}
                                     <Card
-                                        className={`relative overflow-hidden bg-background ${isReserved ? "" : "border-2 border-green-600"}`}
+                                        className={`relative overflow-hidden border-2 ${isReserved ? "border-red-700 bg-red-50 dark:border-red-500 dark:bg-red-950" : "border-green-600 bg-background"}`}
                                     >
                                         <CardContent className="p-0">
                                             <div className="grid md:grid-cols-[220px_1fr_auto] md:items-stretch">
@@ -283,6 +283,9 @@ export default function NosChiotsPage() {
                                                         Voir plus de photos
                                                     </span>
                                                 </Link>
+                                                <span className={`pointer-events-none absolute top-3 left-3 z-10 max-w-[calc(100%-1.5rem)] rounded-md px-3 py-1.5 text-sm font-bold tracking-wide text-white uppercase shadow-md ring-2 ring-white ${isReserved ? "bg-red-700" : "bg-green-700"}`}>
+                                                    {statusLabel}
+                                                </span>
                                                 {firstImage ? <PhotoZoom src={firstImage.sourceSrc ?? firstImage.src} alt={firstImage.alt} compact /> : null}
                                                 </div>
 
@@ -315,11 +318,6 @@ export default function NosChiotsPage() {
                                                                 Fiche portée
                                                             </Badge>
                                                         ) : null}
-                                                        {isReserved ? (
-                                                            <Badge variant="secondary">{statusLabel}</Badge>
-                                                        ) : (
-                                                            <Badge className={sexActionClass}>Disponible</Badge>
-                                                        )}
                                                         {priceLabel ? (
                                                             <Badge variant="outline" className={priceTextClass}>
                                                                 <Banknote className="mr-1 h-4 w-4 text-green-600 dark:text-green-400" aria-hidden="true" />
@@ -378,7 +376,7 @@ export default function NosChiotsPage() {
                                                         Voir la fiche détaillée
                                                     </Link>
                                                     {isReserved ? (
-                                                        <span className="cursor-not-allowed rounded-md border border-green-700 bg-green-50 px-4 py-2 text-center font-medium text-green-800">
+                                                        <span className="rounded-md bg-red-700 px-4 py-2 text-center font-semibold text-white">
                                                             {puppy.name} est {statusLabel.toLowerCase()}
                                                         </span>
                                                     ) : (
