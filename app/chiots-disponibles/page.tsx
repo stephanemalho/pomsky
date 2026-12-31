@@ -225,25 +225,16 @@ export default function NosChiotsPage() {
 
             <main className="pb-16">
                 <div className="container mx-auto my-12">
-                    <section className="mb-12 space-y-4 text-center">
+                    <section className="mb-6 space-y-4 text-center">
                         <h1 className="text-xl font-bold md:text-3xl">{pageContent.puppies.h1}</h1>
                         <p className="mx-auto max-w-3xl text-md text-muted-foreground">
                             {pageContent.puppies.descriptionSecondary}
                         </p>
-                        <p className="mx-auto max-w-3xl text-md text-muted-foreground">
-                            Chaque chiot dispose maintenant d'une fiche dédiée avec ses photos, ses parents, son statut, ses informations administratives et son lien de réservation.
-                        </p>
                     </section>
 
-                    <section className="my-12 rounded-3xl border border-primary/10 bg-muted/20 p-4 shadow-sm md:p-8">
+                    <section className="mb-12 rounded-3xl border border-primary/10 bg-muted/20 p-4 shadow-sm md:p-8">
                         <div className="mb-8 max-w-3xl space-y-3">
-                            <Badge variant="secondary" className="w-fit">
-                                Chiots disponibles
-                            </Badge>
                             <h2 className="text-2xl font-bold md:text-3xl">{availablePuppiesTitle}</h2>
-                            <p className="text-muted-foreground">
-                                Retrouvez ici tous les chiots actuellement présentés par l'élevage. Les chiots réservés restent affichés pour suivre les portées, mais seuls les chiots encore ouverts à la réservation sont comptabilisés comme disponibles.
-                            </p>
                         </div>
 
                         <div className="grid gap-5">
@@ -265,8 +256,11 @@ export default function NosChiotsPage() {
 
                                 return (
                                     <Fragment key={puppy.name}>
+                                    {index === availablePuppies.length && (
+                                        <h2 className="mt-8 border-t pt-8 text-2xl font-bold md:text-3xl">Chiots réservés</h2>
+                                    )}
                                     <Card
-                                        className={`relative overflow-hidden bg-background ${isReserved ? "border-2 border-green-600 ring-2 ring-green-600/20 ring-offset-2 ring-offset-background" : ""}`}
+                                        className={`relative overflow-hidden bg-background ${isReserved ? "" : "border-2 border-green-600"}`}
                                     >
                                         <CardContent className="p-0">
                                             <div className="grid md:grid-cols-[220px_1fr_auto] md:items-stretch">
@@ -322,7 +316,7 @@ export default function NosChiotsPage() {
                                                             </Badge>
                                                         ) : null}
                                                         {isReserved ? (
-                                                            <Badge className="bg-green-700 text-white hover:bg-green-700">{statusLabel}</Badge>
+                                                            <Badge variant="secondary">{statusLabel}</Badge>
                                                         ) : (
                                                             <Badge className={sexActionClass}>Disponible</Badge>
                                                         )}
@@ -449,7 +443,7 @@ export default function NosChiotsPage() {
                                 id: "bambou-apache",
                                 breed: "POMSKY F6",
                                 title: "Bambou & Apache dit Chouchou",
-                                text: `Les quatre chiots Pomsky F6 ont un pelage fluffy. Yumi se distingue par sa robe chocolat et blanche et ses yeux marron clair aux reflets ambrés. Les trois autres ont les yeux bleus. Ambre a une robe chocolat, Anoki et Bella une robe noire et blanche. Bella et Yumi sont déjà réservées. Le départ des chiots est prévu le ${bambouChouchouDepartureDate}.`,
+                                text: `Les quatre chiots Pomsky F6 ont un pelage fluffy. À l’âge adulte, ils devraient être de format Toy ou Miniature. Yumi se distingue par sa robe chocolat et blanche et ses yeux marron clair aux reflets ambrés. Les trois autres ont les yeux bleus. Ambre a une robe chocolat, Anoki et Bella une robe noire et blanche. Bella est déjà réservée. Yumi est disponible à la réservation. Le départ des chiots est prévu le ${bambouChouchouDepartureDate}.`,
                                 date: "2026-12-03",
                                 dateLabel: "Naissance le 3 décembre 2026",
                                 parents: [

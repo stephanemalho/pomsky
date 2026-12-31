@@ -304,7 +304,12 @@ export default async function PuppyDetailPage({ params }: PuppyPageProps) {
                                             { icon: Weight, iconColor: "text-teal-600 dark:text-teal-400", label: "Poids estimé", value: puppy.weight },
                                             { icon: BadgeCheck, iconColor: "text-blue-600 dark:text-blue-400", label: "Format", value: puppy.size },
                                             { icon: ShieldCheck, iconColor: "text-emerald-600 dark:text-emerald-400", label: "Pelage", value: puppy.ruler },
-                                            ...(priceLabel ? [{ icon: Banknote, iconColor: "text-green-600 dark:text-green-400", label: "Prix", value: priceLabel }] : []),
+                                            ...(priceLabel ? [{
+                                                icon: Banknote,
+                                                iconColor: "text-green-600 dark:text-green-400",
+                                                label: "Prix",
+                                                value: puppy.isReserved ? <s>{priceLabel}</s> : priceLabel,
+                                            }] : []),
                                             { icon: MapPin, iconColor: "text-orange-600 dark:text-orange-400", label: "Remise", value: "Retrait à l'élevage uniquement, sauf cas particulier pour les pays étrangers. Nous accompagnons les adoptants si besoin pour préserver les meilleures conditions du chiot." },
                                         ].map((item) => {
                                             const Icon = item.icon;

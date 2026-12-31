@@ -326,16 +326,17 @@ const puppiesUnsorted: Puppy[] = [
     },
     {
         name: "YUMI",
-        isReserved: true,
-        updatedAt: "2026-12-28",
+        price: 3500,
+        priceCurrency: "EUR",
+        updatedAt: "2026-12-31",
         coat: "Pomsky F6",
         color: "Chocolat et blanc",
         sexe: "Femelle",
-        size: "Format à préciser",
+        size: "Toy ou Miniature (estimation)",
         ruler: "Pelage fluffy",
         weight: "Poids adulte à préciser",
         parents: "Parents : BAMBOU & CHOUCHOU",
-        readyDate: "Réservée",
+        readyDate: "Disponible à la réservation",
         age: "Née le 3 décembre 2026",
         birthDate: "2026-12-03",
         departureDate: bambouChouchouDepartureDate,
@@ -344,27 +345,31 @@ const puppiesUnsorted: Puppy[] = [
             "Yumi est une femelle Pomsky F6 née le 3 décembre 2026. Deux petites touches de blanc au-dessus de ses yeux marron clair aux reflets ambrés se détachent sur son masque chocolat. Son pelage fluffy forme une collerette blanche autour de ses joues. Sa mère Bambou et son père Apache, dit Chouchou, ont tous deux passé les tests ADN Embark et Antagène.",
         highlights: ["Pomsky F6", "Robe chocolat et blanche", "Yeux marron clair aux reflets ambrés", "Pelage fluffy"],
         images: puppyImages("Yumi", [
-            "yumi-pomsky-f6-1.webp",
-            "yumi-pomsky-f6-2.webp",
-            "yumi-pomsky-f6-3.webp",
-            "yumi-pomsky-f6-4.webp",
-            "yumi-pomsky-f6-5.webp",
-            "yumi-pomsky-f6-6.webp",
-        ], "jpeg", "Yumi, femelle Pomsky F6 chocolat et blanche, une patte sur le bord de son panier à carreaux rouges", "contain"),
+            "yumi-pomsky-f6-20261231-1-v2.webp",
+            "yumi-pomsky-f6-20261231-2.webp",
+            "yumi-pomsky-f6-20261231-3.webp",
+            "yumi-pomsky-f6-20261231-4.webp",
+            "yumi-pomsky-f6-20261231-5.webp",
+            "yumi-pomsky-f6-20261231-6.webp",
+            "yumi-pomsky-f6-20261231-7.webp",
+            "yumi-pomsky-f6-20261231-8.webp",
+            "yumi-pomsky-f6-20261231-9.webp",
+        ], "jpeg", "Yumi, femelle Pomsky F6 chocolat et blanche, les pattes sur le bord d’une boîte cadeau verte", "contain"),
         video: {
             src: "/pages/puppies/yumi-pomsky-f6.mp4",
-            poster: "/pages/puppies/yumi-pomsky-f6-1.webp",
+            poster: "/pages/puppies/yumi-pomsky-f6-20261231-1-v2.webp",
         },
         linkTo: "/contact",
     },
     {
         name: "BELLA",
+        price: 5000,
         isReserved: true,
-        updatedAt: "2026-12-28",
+        updatedAt: "2026-12-31",
         coat: "Pomsky F6",
         color: "Noir et blanc",
         sexe: "Femelle",
-        size: "Format à préciser",
+        size: "Toy ou Miniature (estimation)",
         ruler: "Pelage fluffy",
         weight: "Poids adulte à préciser",
         parents: "Parents : BAMBOU & CHOUCHOU",
@@ -377,20 +382,25 @@ const puppiesUnsorted: Puppy[] = [
             "Bella est une femelle Pomsky F6 née le 3 décembre 2026. Son pelage fluffy est noir et blanc. Une large marque blanche en forme de cœur se dessine sur son front, juste au-dessus du masque noir qui encadre ses yeux bleus. Sa mère Bambou et son père Apache, dit Chouchou, ont tous deux passé les tests ADN Embark et Antagène.",
         highlights: ["Pomsky F6", "Robe noire et blanche", "Yeux bleus", "Pelage fluffy"],
         images: puppyImages("Bella", [
-            "bella-pomsky-f6-1.webp",
-            "bella-pomsky-f6-2.webp",
-            "bella-pomsky-f6-3.webp",
-            "bella-pomsky-f6-4.webp",
-        ], "jpeg", "Bella, femelle Pomsky F6 noire et blanche aux yeux bleus, de face dans son panier à carreaux rouges", "contain"),
+            "bella-pomsky-f6-20261231-1.webp",
+            "bella-pomsky-f6-20261231-2.webp",
+            "bella-pomsky-f6-20261231-3.webp",
+            "bella-pomsky-f6-20261231-4.webp",
+            "bella-pomsky-f6-20261231-5.webp",
+            "bella-pomsky-f6-20261231-6.webp",
+            "bella-pomsky-f6-20261231-7.webp",
+        ], "jpeg", "Bella, femelle Pomsky F6 noire et blanche aux yeux bleus, les pattes sur le bord d’une boîte cadeau verte", "contain"),
         linkTo: "/contact",
     },
     {
         name: "AMBRE",
-        updatedAt: "2026-12-28",
+        price: 5000,
+        priceCurrency: "EUR",
+        updatedAt: "2026-12-31",
         coat: "Pomsky F6",
         color: "Chocolat",
         sexe: "Femelle",
-        size: "Format à préciser",
+        size: "Toy ou Miniature (estimation)",
         ruler: "Pelage fluffy",
         weight: "Poids adulte à préciser",
         parents: "Parents : BAMBOU & CHOUCHOU",
@@ -403,21 +413,22 @@ const puppiesUnsorted: Puppy[] = [
             "Ambre est une femelle Pomsky F6 née le 3 décembre 2026. Deux marques chocolat soulignent ses yeux bleus, de chaque côté d’une large bande blanche qui descend jusqu’au museau. Son pelage fluffy forme une collerette claire autour de ses joues. Sa mère Bambou et son père Apache, dit Chouchou, ont tous deux passé les tests ADN Embark et Antagène.",
         highlights: ["Pomsky F6", "Robe chocolat", "Yeux bleus", "Pelage fluffy"],
         images: puppyImages("Ambre", [
-            "ambre-pomsky-f6-1.webp",
-            "ambre-pomsky-f6-2.webp",
-            "ambre-pomsky-f6-3.webp",
-            "ambre-pomsky-f6-4.webp",
-            "ambre-pomsky-f6-5.webp",
-        ], "jpeg", "Ambre, femelle Pomsky F6 chocolat aux yeux bleus, dans son panier à carreaux rouges", "contain"),
+            "ambre-pomsky-f6-20261231-couverture.webp",
+            "ambre-pomsky-f6-20261231-1.webp",
+            "ambre-pomsky-f6-20261231-3.webp",
+            "ambre-pomsky-f6-20261231-4-v2.webp",
+            "ambre-pomsky-f6-20261231-5.webp",
+        ], "jpeg", "Ambre, femelle Pomsky F6 chocolat aux yeux bleus, couchée entre un père Noël et une maison en pain d’épices", "contain"),
         video: {
             src: "/pages/puppies/ambre-pomsky-f6.mp4",
-            poster: "/pages/puppies/ambre-pomsky-f6-1.webp",
+            poster: "/pages/puppies/ambre-pomsky-f6-20261231-couverture.webp",
         },
         linkTo: "/contact",
     },
     {
         name: "ANOKI",
-        updatedAt: "2026-12-28",
+        price: 4000,
+        updatedAt: "2026-12-31",
         coat: "Pomsky F6",
         color: "Noir et blanc",
         sexe: "Mâle",
@@ -435,20 +446,23 @@ const puppiesUnsorted: Puppy[] = [
             "Anoki est un mâle Pomsky F6 né le 3 décembre 2026. Son masque noir met en valeur ses yeux bleus. Une large bande blanche descend de son front jusqu’au museau. Son pelage fluffy est particulièrement fourni autour des joues et du poitrail. À l’âge adulte, Anoki devrait être de format Toy ou Miniature. Il possède un pedigree FFP. Sa mère Bambou et son père Apache, dit Chouchou, ont tous deux passé les tests ADN Embark et Antagène.",
         highlights: ["Pomsky F6", "Robe noire et blanche", "Yeux bleus", "Pelage fluffy", "Masque de type Husky"],
         images: puppyImages("Anoki", [
-            "anoki-pomsky-f6-1.webp",
-            "anoki-pomsky-f6-2.webp",
-            "anoki-pomsky-f6-3.webp",
-            "anoki-pomsky-f6-4.webp",
-            "anoki-pomsky-f6-5.webp",
-        ], "jpeg", "Anoki, chiot Pomsky F6 noir et blanc, les pattes sur le bord de son panier à carreaux rouges", "contain"),
+            "anoki-pomsky-f6-20261231-1.webp",
+            "anoki-pomsky-f6-20261231-2.webp",
+            "anoki-pomsky-f6-20261231-3.webp",
+            "anoki-pomsky-f6-20261231-4.webp",
+            "anoki-pomsky-f6-20261231-5.webp",
+            "anoki-pomsky-f6-20261231-6.webp",
+            "anoki-pomsky-f6-20261231-7.webp",
+        ], "jpeg", "Anoki, chiot Pomsky F6 noir et blanc, les pattes sur le bord d’une boîte cadeau verte", "contain"),
         video: {
             src: "/pages/puppies/anoki-pomsky-f6.mp4",
-            poster: "/pages/puppies/anoki-pomsky-f6-1.webp",
+            poster: "/pages/puppies/anoki-pomsky-f6-20261231-1.webp",
         },
         linkTo: "/contact",
     },
 {
     "name": "NOXY",
+    "price": 1500,
     "coat": "Spitz nain Poméranien à marquage Husky",
     "color": "Gris noir et blanc",
     "sexe": "Mâle",
@@ -465,6 +479,20 @@ const puppiesUnsorted: Puppy[] = [
         "Poids adulte estimé : 2 à 3 kg"
     ],
     "images": [
+        {
+            "src": "pages/puppies/noxy-pomeranien-20261231-1.webp",
+            "sourceSrc": "pages/puppies/noxy-pomeranien-20261231-1.webp",
+            "thumbSrc": "pages/puppies/noxy-pomeranien-20261231-1-sm.webp",
+            "alt": "Noxy, Spitz nain Poméranien, parmi les balles multicolores",
+            "fit": "contain"
+        },
+        {
+            "src": "pages/puppies/noxy-pomeranien-20261231-2.webp",
+            "sourceSrc": "pages/puppies/noxy-pomeranien-20261231-2.webp",
+            "thumbSrc": "pages/puppies/noxy-pomeranien-20261231-2-sm.webp",
+            "alt": "Portrait de Noxy de face en extérieur, les pattes sur une branche",
+            "fit": "contain"
+        },
         {
             "src": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-1.webp",
             "sourceSrc": "pages/puppies/noxy-pomeranien-marquage-husky-20261123-1.webp",
@@ -495,11 +523,11 @@ const puppiesUnsorted: Puppy[] = [
         }
     ],
     "video": {
-        "src": "/pages/puppies/noxy-pomeranien-20261123.mp4",
-        "poster": "/pages/puppies/noxy-pomeranien-marquage-husky-20261123-1.webp"
+        "src": "/pages/puppies/noxy-pomeranien-20261231.mp4",
+        "poster": "/pages/puppies/noxy-pomeranien-20261231-1.webp"
     },
     "linkTo": "/contact",
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-31"
 },
     {
         name: "SUNNY",
@@ -1022,7 +1050,7 @@ export const puppies: Puppy[] = puppiesUnsorted.map((puppy) => ({
     ...puppy,
     highlights: [...new Set([...puppy.highlights, ...getPuppyHighlights(puppy)])],
 })).sort((a, b) => {
-    const featuredOrder = ["ATLAS"];
+    const featuredOrder = ["BELLA", "ATLAS"];
     const priority = (puppy: Puppy) => {
         const index = featuredOrder.indexOf(puppy.name);
         return index === -1 ? featuredOrder.length : index;

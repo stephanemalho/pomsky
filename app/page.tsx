@@ -250,6 +250,11 @@ export default function HomePage() {
                     <h1 className="mt-4 text-3xl font-semibold tracking-[0.03em] text-white md:text-4xl lg:text-5xl">
                       {pageContent.home.h1}
                     </h1>
+                    {availablePuppiesCount > 0 && (
+                      <Link href="#chiots-disponibles" className="mt-5 inline-flex rounded-full bg-white px-5 py-3 font-semibold text-[#233b35] hover:bg-white/90">
+                        Voir {availablePuppiesCount === 1 ? "le chiot disponible" : `les ${availablePuppiesCount} chiots disponibles`}
+                      </Link>
+                    )}
                   </div>
                 </div>
                 <div className="mx-auto max-w-6xl overflow-hidden rounded-xl md:rounded-4xl border border-white/12 bg-[#294238]/55 shadow-[0_30px_100px_rgba(0,0,0,0.28)] backdrop-blur-sm">
@@ -298,7 +303,7 @@ export default function HomePage() {
                         className="inline-flex items-center justify-center rounded-md
                          border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold uppercase tracking-[0.2em] text-white transition hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
                       >
-                        Voir les chiots Pomsky disponibles
+                        Voir les chiots disponibles
                       </Link>
                     </div>
                   </div>
@@ -307,6 +312,74 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+        <section id="chiots-disponibles" className="scroll-mt-24 py-6">
+          <div className="container mx-auto p-2">
+            <div className="space-y-8 rounded-2xl border border-primary/10 bg-muted/30 p-6 md:p-10">
+              <div className="space-y-4">
+                <Badge variant="secondary" className="w-fit">
+                  <Heart className="mr-2 h-4 w-4" aria-hidden="true" />
+                  Chiots à adopter
+                </Badge>
+                <div className="flex items-start gap-3">
+                  <SectionTitleIcon icon={PawPrint} />
+                  <h2 className="text-2xl font-bold md:text-3xl">
+                    {availablePuppiesTitle}
+                  </h2>
+                </div>
+              </div>
+
+              {availablePuppies.length > 0 ? (
+                <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+                  {availablePuppies.map((puppy) => {
+                    const firstImage = puppy.images[0]
+
+                    return (
+                      <Link
+                        key={puppy.name}
+                        href={getPuppyUrl(puppy)}
+                        className="group block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                        aria-label={`Voir plus de photos de ${puppy.name}`}
+                      >
+                        <span className="relative block aspect-square overflow-hidden rounded-lg border border-primary/12 bg-background shadow-sm transition group-hover:border-primary/35 group-hover:shadow-md">
+                          {firstImage ? (
+                            <PuppyPicture
+                              image={firstImage}
+                              fill
+                              className="object-cover transition-transform group-hover:scale-105"
+                              sizes="(min-width: 1024px) 16vw, (min-width: 640px) 30vw, 46vw"
+                            />
+                          ) : null}
+                          <span className="absolute bottom-2 right-2 z-10 max-w-[calc(100%-1rem)] rounded-xl bg-background/95 px-2 py-1.5 text-right text-[10px] font-semibold leading-tight text-foreground shadow-md ring-1 ring-primary/20 backdrop-blur-sm">
+                            Voir plus de photos
+                          </span>
+                        </span>
+                        <span className="mt-2 block truncate text-center text-sm font-semibold text-foreground group-hover:text-primary">
+                          {puppy.name}
+                        </span>
+                      </Link>
+                    )
+                  })}
+                </div>
+              ) : null}
+
+              <div className="space-y-5">
+                <p className="max-w-4xl text-muted-foreground leading-relaxed">
+                  La disponibilité des chiots est mise à jour depuis la liste officielle de l'élevage. Le nombre affiché exclut les chiots déjà réservés ou adoptés afin de donner une indication claire aux familles qui souhaitent adopter un Pomsky.
+                </p>
+                <p className="max-w-4xl text-muted-foreground leading-relaxed">
+                  Sur la page dédiée, chaque fiche présente les photos, les parents, le statut de réservation, la fiche administrative de portée et les informations utiles pour préparer une adoption sérieuse.
+                </p>
+                <Link
+                  href="/chiots-disponibles"
+                  className="inline-flex items-center justify-center rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground transition-colors hover:bg-primary/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                >
+                  Voir les fiches des chiots
+                </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Contenu centré */}
         {/* Présentation élevage */}
         <section className="py-16 bg-muted/30 my-8">
@@ -448,74 +521,6 @@ export default function HomePage() {
           >
             En savoir plus sur le Pomsky
           </Link>
-        </section>
-
-        <section className="py-16 my-8">
-          <div className="container mx-auto p-2">
-            <div className="space-y-8 rounded-2xl border border-primary/10 bg-muted/30 p-6 md:p-10">
-              <div className="space-y-4">
-                <Badge variant="secondary" className="w-fit">
-                  <Heart className="mr-2 h-4 w-4" aria-hidden="true" />
-                  Chiots à adopter
-                </Badge>
-                <div className="flex items-start gap-3">
-                  <SectionTitleIcon icon={PawPrint} />
-                  <h2 className="text-2xl font-bold md:text-3xl">
-                    {availablePuppiesTitle}
-                  </h2>
-                </div>
-              </div>
-
-              {availablePuppies.length > 0 ? (
-                <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8">
-                  {availablePuppies.map((puppy) => {
-                    const firstImage = puppy.images[0]
-
-                    return (
-                      <Link
-                        key={puppy.name}
-                        href={getPuppyUrl(puppy)}
-                        className="group block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-                        aria-label={`Voir plus de photos de ${puppy.name}`}
-                      >
-                        <span className="relative block aspect-square overflow-hidden rounded-lg border border-primary/12 bg-background shadow-sm transition group-hover:border-primary/35 group-hover:shadow-md">
-                          {firstImage ? (
-                            <PuppyPicture
-                              image={firstImage}
-                              fill
-                              className="object-cover transition-transform group-hover:scale-105"
-                              sizes="(min-width: 1280px) 132px, (min-width: 1024px) 15vw, (min-width: 768px) 22vw, (min-width: 640px) 30vw, 46vw"
-                            />
-                          ) : null}
-                          <span className="absolute bottom-2 right-2 z-10 max-w-[calc(100%-1rem)] rounded-xl bg-background/95 px-2 py-1.5 text-right text-[10px] font-semibold leading-tight text-foreground shadow-md ring-1 ring-primary/20 backdrop-blur-sm">
-                            Voir plus de photos
-                          </span>
-                        </span>
-                        <span className="mt-2 block truncate text-center text-sm font-semibold text-foreground group-hover:text-primary">
-                          {puppy.name}
-                        </span>
-                      </Link>
-                    )
-                  })}
-                </div>
-              ) : null}
-
-              <div className="space-y-5">
-                <p className="max-w-4xl text-muted-foreground leading-relaxed">
-                  La disponibilité des chiots est mise à jour depuis la liste officielle de l'élevage. Le nombre affiché exclut les chiots déjà réservés ou adoptés afin de donner une indication claire aux familles qui souhaitent adopter un Pomsky.
-                </p>
-                <p className="max-w-4xl text-muted-foreground leading-relaxed">
-                  Sur la page dédiée, chaque fiche présente les photos, les parents, le statut de réservation, la fiche administrative de portée et les informations utiles pour préparer une adoption sérieuse.
-                </p>
-                <Link
-                  href="/chiots-disponibles"
-                  className="inline-flex items-center justify-center rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground transition-colors hover:bg-primary/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-                >
-                  Voir la page des Pomsky disponibles
-                </Link>
-              </div>
-            </div>
-          </div>
         </section>
 
         <section className="py-16 my-8 bg-muted/30">
