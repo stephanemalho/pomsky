@@ -242,7 +242,7 @@ export default async function PuppyDetailPage({ params }: PuppyPageProps) {
                                         priority={index === 0}
                                         sizes={index === 0
                                             ? "(min-width: 1024px) 52vw, 100vw"
-                                            : "(min-width: 1024px) 25vw, 50vw"}
+                                            : "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"}
                                         className="object-contain p-2"
                                     />
                                     <PhotoZoom src={image.sourceSrc ?? image.src} alt={image.alt} compact={index === 0} />
